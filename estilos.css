@@ -1,0 +1,191 @@
+.texto-altomayo-rojo {
+  color: rgb(200, 16, 46) !important;
+}
+
+.btn-altomayo {
+  background-color: rgb(200, 16, 46);
+  border-color: rgb(200, 16, 46);
+  color: rgb(255, 255, 255);
+}
+
+.btn-altomayo:hover {
+  background-color: hwb(350 5% 39%);
+  border-color: lch(32.6% 61.41 27.87);
+  color: lab(100% 0.01 -0.01);
+}
+
+.badge-altomayo-verde {
+  background-color: hsl(135, 21%, 93%);
+  color: hsl(131, 32%, 27%);
+  border: 1px solid hsl(131, 32%, 27%);
+}
+
+.texto-altomayo-verde {
+  color: hsl(131, 32%, 27%);
+}
+
+.imgcarrusel {
+  height: 420px;
+  object-fit: cover;
+}
+
+.bg-altomayo-negro {
+  background-color: hsl(0, 0%, 0%);
+}
+
+.numero-altomayo {
+  width: 45px;
+  height: 45px;
+  background-color: oklab(94.743% -0.01043 0.00506);
+  color: lch(34.31% 29.02 146.06);
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.tarjeta-altomayo {
+  border: 1px solid #E0E0E0 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-altomayo:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24) !important;
+}
+
+.enlace-altomayo {
+  color: lch(42.53% 74.96 28.45);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.enlace-altomayo:hover {
+  color: lab(32.6% 54.29 28.71);
+  text-decoration: underline;
+}
+
+.badge-altomayo-verde-oscuro {
+  background-color: rgba(46, 90, 54, 0.25);
+  color: lch(68.62% 29.28 147.31);
+  border: 1px solid lch(34.31% 29.02 146.06);
+}
+
+.check-altomayo {
+  width: 28px;
+  height: 28px;
+  background-color: oklch(42.539% 0.07693 148.339);
+  color: oklch(100% 0.00011 271.152);
+  font-size: 14px;
+}
+
+.img-nosotros {
+  max-height: 450px;
+  object-fit: cover;
+}
+
+.tarjeta-testimonio {
+  background-color: oklab(97.015% 0 -0.00011);
+  border: none;
+  border-radius: 18px;
+}
+
+.bg-altomayo-rojo {
+  background-color: oklab(53.034000000000006% 0.19188 0.07871) !important;
+}
+
+.btn-altomayo-negro {
+  background-color: oklab(0% 0 0) !important;
+  border-color: #000000 !important;
+  color: lch(100% 0.01 296.81) !important;
+}
+
+.btn-altomayo-negro:hover {
+  background-color: rgb(34, 34, 34) !important;
+  border-color: lch(13.23% 0 296.81) !important;
+  color: lch(100% 0.01 296.81) !important;
+}
+
+.logo-footer {
+  height: 75px;
+  width: auto;
+  object-fit: contain;
+}
+
+.enlace-footer:hover {
+  color: hwb(350 6% 22%) !important;
+}
+
+.img-redondeada {
+  border-radius: 18px !important;
+}
+
+.circulo-etapa {
+  width: 38px;
+  height: 38px;
+  background-color: hsl(0, 0%, 0%);
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.caja-parametros {
+  background-color: oklab(20.019000000000002% 0 -0.00002);
+  border: 1px solid hwb(0 16% 84%);
+  border-radius: 16px;
+}
+
+.fila-parametro {
+  border-bottom: 1px solid hwb(0 15% 85%);
+}
+
+.fila-parametro:last-child {
+  border-bottom: none;
+}
+
+.banner-productos {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url('../imagenes/pro1.png') !important;
+  background-size: cover !important;
+  background-position: right bottom !important; 
+  background-repeat: no-repeat !important;
+  min-height: 460px;
+}
+
+.titulo-capsula-negra {
+  background-color: #000000;
+  color: #FFFFFF;
+  border-radius: 50px;
+}
+
+.img-producto {
+  height: 210px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid lab(34.31% -24.07 16.2) !important;
+  outline-offset: 3px;
+}
+
+.banner-contacto {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.68), hwb(0 0% 100% / 0.68)), url('../imagenes/contacto.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 400px;
+}
+
+.caja-contacto {
+  border-radius: 20px;
+}
+
+.cuadro-mapa-altomayo {
+  background-color: lab(92.7% 0 -0.01);
+  border-radius: 20px;
+  min-height: 220px;
+}

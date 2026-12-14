@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+        <title>Productos | Altomayo</title>
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+  
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top py-3">
+    <div class="container">
+      
+      <a class="navbar-brand d-flex align-items-center fw-bold text-dark text-uppercase" href="index.html">
+        <img src="imagenes/images.jpg" alt="Logo Altomayo" style="height: 45px; width: auto;" class="me-2">
+        Altomayo
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 fw-semibold">
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="procesos.html">Procesos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="productos.html">Productos</a>
+          </li>
+        <li class="nav-item">
+            <a class="nav-link active texto-altomayo-rojo" href="contacto.html">Contacto</a>
+          </li>
+          </ul>
+        <a href="contacto.html" class="btn btn-altomayo fw-semibold px-4 py-2 rounded-3">
+          Solicitar cotización
+        </a>
+      </div>
+
+    </div>
+  </nav>
+
+  <section class="text-white py-5 d-flex align-items-center banner-contacto">
+    <div class="container py-4">
+      <div class="row">
+        <div class="col-12 col-lg-8">
+          <span class="badge rounded-pill px-3 py-2 mb-3 text-uppercase fw-semibold badge-altomayo-verde-oscuro">
+            Contacto
+          </span>
+          <h1 class="display-5 fw-bold text-white mb-3">
+            Solicita una cotización para tu próximo lote
+          </h1>
+          <p class="lead text-light mb-0">
+            Respondemos en menos de 24 horas hábiles con precios por volumen, muestras y fechas de despacho.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formulario-contacto" class="bg-light text-dark py-5">
+    <div class="container py-4">
+      <div class="row g-4 g-lg-5">
+        
+        <div class="col-12 col-lg-7">
+          <div class="card bg-white text-dark p-4 p-md-5 tarjeta-altomayo caja-contacto">
+            <h2 class="h3 fw-bold mb-2">Datos de contacto</h2>
+
+            <form class="needs-validation" novalidate>
+              
+              <label for="nombreCompleto" class="form-label text-uppercase fw-bold fs-6 text-success mt-3">Nombre completo</label>
+              <input type="text" class="form-control fst-italic fs-6" id="nombreCompleto" placeholder="Ingresar nombres y apellidos completos" required>
+              <div class="invalid-feedback">Por favor, ingresa tu nombre completo.</div>
+
+              <label for="correo" class="form-label text-uppercase fw-bold fs-6 text-success mt-3">Correo electrónico</label>
+              <input type="email" class="form-control fst-italic fs-6" id="correo" placeholder="nombre@empresa.pe" required>
+              <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+
+              <label for="tipoCliente" class="form-label text-uppercase fw-bold fs-6 text-success mt-3">Tipo de cliente</label>
+              <input type="text" class="form-control fst-italic fs-6" id="tipoCliente" placeholder="Productor / Exportador / Tostador" required>
+              <div class="invalid-feedback">Indica el tipo de cliente.</div>
+
+              <label for="empresa" class="form-label text-uppercase fw-bold fs-6 text-success mt-3">Empresa</label>
+              <input type="text" class="form-control fst-italic fs-6" id="empresa" placeholder="Nombre de tu empresa" required>
+              <div class="invalid-feedback">Por favor, ingresa el nombre de tu empresa.</div>
+              
+              <label for="telefono" class="form-label text-uppercase fw-bold fs-6 text-success mt-3">Teléfono</label>
+              <input type="tel" class="form-control fst-italic fs-6" id="telefono" placeholder="+51 9xx xxx xxx" required>
+              <div class="invalid-feedback">Por favor, ingresa un número de teléfono.</div>
+            
+
+              <label for="volumen" class="form-label text-uppercase fw-bold fs-6 text-success mt-3">Volumen mensual estimado</label>
+              <input type="text" class="form-control fst-italic fs-6" id="volumen" placeholder="Ej. 10 sacos de 60 kg" required>
+              <div class="invalid-feedback">Indica el volumen mensual estimado.</div>
+
+              <label for="mensaje" class="form-label text-uppercase fw-bold fs-6 text-success mt-3">Mensaje</label>
+              <textarea class="form-control fst-italic fs-6" id="mensaje" rows="3" placeholder="Cuéntanos qué café buscas, origen y perfil de taza" required></textarea>
+              <div class="invalid-feedback">Por favor, escribe tu consulta o requerimiento.</div>
+
+              <div class="mt-4">
+                <button type="submit" class="btn btn-altomayo fw-semibold px-4 py-2 rounded-3">
+                  Enviar solicitud
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-5 d-flex flex-column gap-4">
+          
+          <div class="bg-altomayo-negro text-white p-4 p-md-5 shadow caja-contacto">
+            <h3 class="h4 fw-bold mb-3">Visítanos en Lima</h3>
+            <ul class="list-unstyled d-flex flex-column gap-3 small text-light mb-0">
+              <li>Av. Industrial 15020, Ate, Lima — Perú</li>
+              <li>+51 1 000 0000</li>
+              <li class="fw-semibold texto-altomayo-rojo">ventas@altomayo.com.pe</li>
+              <li>Lun–Vie 7:00 – 17:00 · Sáb 8:00 – 12:00</li>
+            </ul>
+          </div>
+
+<div class="flex-grow-1 overflow-hidden shadow-sm position-relative cuadro-mapa-altomayo">
+  <img src="imagenes/cafe.jpg" class="w-100 h-100 object-fit-cover" style="min-height: 250px; object-fit: cover;" alt="Ubicación Altomayo en Ate, Lima">
+  <div class="position-absolute bottom-0 start-0 end-0 p-3 bg-dark bg-opacity-75 text-white d-flex justify-content-between align-items-center">
+    <span class="small fw-semibold">Av. Industrial 1450, Ate, Lima</span>
+    <a href="https://google.com" target="_blank" class="btn btn-sm btn-altomayo fw-semibold">
+      Abrir mapa
+    </a>
+  </div>
+</div>
+
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+ 
+
+
+
+  <!-- Script de validación en rojo -->
+  <script>
+    (function () {
+      'use strict'
+      var forms = document.querySelectorAll('.needs-validation')
+      Array.prototype.slice.call(forms).forEach(function (form) {
+        form.addEventListener('submit', function (event) {
+          if (!form.checkValidity()) {
+            event.preventDefault()
+            event.stopPropagation()
+          }
+          form.classList.add('was-validated')
+        }, false)
+      })
+    })()
+  </script>
